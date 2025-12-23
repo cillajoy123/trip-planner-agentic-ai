@@ -1,0 +1,386 @@
+{
+  "destination": "Paris, France",
+  "duration": 5,
+  "totalBudget": 3000,
+  "currency": "USD",
+  "overview": "Experience the magic of Paris with this 5-day romantic getaway. Explore iconic landmarks, indulge in world-class cuisine, and immerse yourself in French culture and art.",
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "Day 1",
+      "title": "Arrival & Eiffel Tower",
+      "activities": [
+        {
+          "time": "10:00 AM",
+          "activity": "Arrival & Hotel Check-in",
+          "description": "Arrive at Charles de Gaulle Airport, transfer to hotel in the Latin Quarter, and settle in.",
+          "cost": 50,
+          "location": "Latin Quarter",
+          "tips": "Book airport transfer in advance for better rates"
+        },
+        {
+          "time": "2:00 PM",
+          "activity": "Eiffel Tower Visit",
+          "description": "Visit the iconic Eiffel Tower, take the elevator to the summit for breathtaking views of Paris.",
+          "cost": 28,
+          "location": "Champ de Mars, 5 Avenue Anatole France",
+          "tips": "Book tickets online to skip the long queues"
+        },
+        {
+          "time": "5:00 PM",
+          "activity": "Seine River Cruise",
+          "description": "Enjoy a relaxing cruise along the Seine River, passing by Notre-Dame, Louvre, and other landmarks.",
+          "cost": 15,
+          "location": "Port de la Bourdonnais",
+          "tips": "Sunset cruises offer the best views and atmosphere"
+        }
+      ],
+      "meals": {
+        "breakfast": {
+          "name": "Hotel Breakfast",
+          "cost": 15,
+          "location": "Hotel Restaurant"
+        },
+        "lunch": {
+          "name": "Café de Flore",
+          "cost": 35,
+          "location": "172 Boulevard Saint-Germain"
+        },
+        "dinner": {
+          "name": "Le Jules Verne",
+          "cost": 120,
+          "location": "Eiffel Tower, 2nd Floor"
+        }
+      },
+      "accommodation": {
+        "name": "Hotel Le Petit Paris",
+        "type": "3-star Boutique Hotel",
+        "cost": 150,
+        "location": "Latin Quarter, 5th Arrondissement"
+      },
+      "transportation": {
+        "type": "Airport Transfer & Metro Pass",
+        "cost": 65,
+        "details": "Private airport transfer and 5-day Paris Visite travel pass"
+      },
+      "dailyBudget": 478
+    },
+    {
+      "day": 2,
+      "date": "Day 2",
+      "title": "Louvre & Champs-Élysées",
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "activity": "Louvre Museum",
+          "description": "Explore the world's largest art museum, home to the Mona Lisa, Venus de Milo, and thousands of masterpieces.",
+          "cost": 17,
+          "location": "Rue de Rivoli",
+          "tips": "Arrive early to avoid crowds, focus on specific galleries"
+        },
+        {
+          "time": "2:00 PM",
+          "activity": "Tuileries Garden Walk",
+          "description": "Stroll through the beautiful Tuileries Garden, a perfect spot for relaxation between museums.",
+          "cost": 0,
+          "location": "Between Louvre and Place de la Concorde",
+          "tips": "Great for photos and people-watching"
+        },
+        {
+          "time": "4:00 PM",
+          "activity": "Champs-Élysées Shopping",
+          "description": "Walk down the famous Champs-Élysées avenue, visit luxury boutiques and the Arc de Triomphe.",
+          "cost": 15,
+          "location": "Avenue des Champs-Élysées",
+          "tips": "Climb the Arc de Triomphe for panoramic views"
+        }
+      ],
+      "meals": {
+        "breakfast": {
+          "name": "Angelina Paris",
+          "cost": 20,
+          "location": "226 Rue de Rivoli"
+        },
+        "lunch": {
+          "name": "Café Marly",
+          "cost": 45,
+          "location": "93 Rue de Rivoli, Louvre"
+        },
+        "dinner": {
+          "name": "L'Atelier de Joël Robuchon",
+          "cost": 95,
+          "location": "133 Avenue des Champs-Élysées"
+        }
+      },
+      "accommodation": {
+        "name": "Hotel Le Petit Paris",
+        "type": "3-star Boutique Hotel",
+        "cost": 150,
+        "location": "Latin Quarter, 5th Arrondissement"
+      },
+      "transportation": {
+        "type": "Metro",
+        "cost": 0,
+        "details": "Included in Paris Visite pass"
+      },
+      "dailyBudget": 342
+    },
+    {
+      "day": 3,
+      "date": "Day 3",
+      "title": "Montmartre & Sacré-Cœur",
+      "activities": [
+        {
+          "time": "10:00 AM",
+          "activity": "Sacré-Cœur Basilica",
+          "description": "Visit the stunning white basilica atop Montmartre hill, enjoy panoramic views of Paris.",
+          "cost": 0,
+          "location": "35 Rue du Chevalier de la Barre",
+          "tips": "Free entry to basilica, small fee for dome access"
+        },
+        {
+          "time": "12:00 PM",
+          "activity": "Montmartre Walking Tour",
+          "description": "Explore the artistic neighborhood of Montmartre, visit Place du Tertre and see street artists.",
+          "cost": 25,
+          "location": "Montmartre, 18th Arrondissement",
+          "tips": "Wear comfortable shoes, lots of stairs and cobblestones"
+        },
+        {
+          "time": "3:00 PM",
+          "activity": "Moulin Rouge Area",
+          "description": "Walk through Pigalle district, see the famous Moulin Rouge cabaret from outside.",
+          "cost": 0,
+          "location": "82 Boulevard de Clichy",
+          "tips": "Book tickets in advance if you want to see a show"
+        },
+        {
+          "time": "7:00 PM",
+          "activity": "Evening Show at Moulin Rouge",
+          "description": "Optional: Attend the spectacular cabaret show with dinner.",
+          "cost": 180,
+          "location": "82 Boulevard de Clichy",
+          "tips": "Dress code: smart casual, no shorts or sneakers"
+        }
+      ],
+      "meals": {
+        "breakfast": {
+          "name": "Hotel Breakfast",
+          "cost": 15,
+          "location": "Hotel Restaurant"
+        },
+        "lunch": {
+          "name": "Le Consulat",
+          "cost": 35,
+          "location": "18 Rue Norvins, Montmartre"
+        },
+        "dinner": {
+          "name": "Included in Moulin Rouge Show",
+          "cost": 0,
+          "location": "Moulin Rouge"
+        }
+      },
+      "accommodation": {
+        "name": "Hotel Le Petit Paris",
+        "type": "3-star Boutique Hotel",
+        "cost": 150,
+        "location": "Latin Quarter, 5th Arrondissement"
+      },
+      "transportation": {
+        "type": "Metro",
+        "cost": 0,
+        "details": "Included in Paris Visite pass"
+      },
+      "dailyBudget": 405
+    },
+    {
+      "day": 4,
+      "date": "Day 4",
+      "title": "Versailles Day Trip",
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "activity": "Train to Versailles",
+          "description": "Take the RER C train from Paris to Versailles (about 40 minutes).",
+          "cost": 7,
+          "location": "Versailles-Château-Rive-Gauche Station",
+          "tips": "Go early to beat the crowds"
+        },
+        {
+          "time": "9:30 AM",
+          "activity": "Palace of Versailles",
+          "description": "Tour the magnificent palace, Hall of Mirrors, and royal apartments.",
+          "cost": 27,
+          "location": "Place d'Armes, Versailles",
+          "tips": "Audio guide included, allow 2-3 hours for palace"
+        },
+        {
+          "time": "1:00 PM",
+          "activity": "Versailles Gardens",
+          "description": "Explore the stunning formal gardens, fountains, and Marie Antoinette's estate.",
+          "cost": 10,
+          "location": "Palace Gardens",
+          "tips": "Rent a golf cart or bike to cover more ground"
+        },
+        {
+          "time": "5:00 PM",
+          "activity": "Return to Paris",
+          "description": "Take the train back to Paris, evening free for relaxation.",
+          "cost": 7,
+          "location": "Paris",
+          "tips": "Have dinner in a quieter neighborhood"
+        }
+      ],
+      "meals": {
+        "breakfast": {
+          "name": "Hotel Breakfast",
+          "cost": 15,
+          "location": "Hotel Restaurant"
+        },
+        "lunch": {
+          "name": "La Petite Venise",
+          "cost": 40,
+          "location": "Versailles Gardens"
+        },
+        "dinner": {
+          "name": "Le Comptoir du Relais",
+          "cost": 55,
+          "location": "9 Carrefour de l'Odéon, Paris"
+        }
+      },
+      "accommodation": {
+        "name": "Hotel Le Petit Paris",
+        "type": "3-star Boutique Hotel",
+        "cost": 150,
+        "location": "Latin Quarter, 5th Arrondissement"
+      },
+      "transportation": {
+        "type": "RER Train to Versailles",
+        "cost": 14,
+        "details": "Round trip train tickets"
+      },
+      "dailyBudget": 325
+    },
+    {
+      "day": 5,
+      "date": "Day 5",
+      "title": "Latin Quarter & Departure",
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "activity": "Notre-Dame Area",
+          "description": "Visit the area around Notre-Dame Cathedral (exterior only due to restoration), explore Île de la Cité.",
+          "cost": 0,
+          "location": "Île de la Cité",
+          "tips": "Visit Sainte-Chapelle nearby for stunning stained glass"
+        },
+        {
+          "time": "11:00 AM",
+          "activity": "Latin Quarter Exploration",
+          "description": "Wander through the historic Latin Quarter, visit Shakespeare and Company bookstore.",
+          "cost": 0,
+          "location": "5th Arrondissement",
+          "tips": "Great area for souvenir shopping"
+        },
+        {
+          "time": "1:00 PM",
+          "activity": "Last-minute Shopping",
+          "description": "Pick up souvenirs, French delicacies, and gifts at local shops.",
+          "cost": 50,
+          "location": "Latin Quarter",
+          "tips": "Buy macarons from Ladurée or Pierre Hermé"
+        },
+        {
+          "time": "4:00 PM",
+          "activity": "Airport Transfer",
+          "description": "Check out of hotel and transfer to Charles de Gaulle Airport.",
+          "cost": 50,
+          "location": "Charles de Gaulle Airport",
+          "tips": "Arrive 3 hours before international flights"
+        }
+      ],
+      "meals": {
+        "breakfast": {
+          "name": "Hotel Breakfast",
+          "cost": 15,
+          "location": "Hotel Restaurant"
+        },
+        "lunch": {
+          "name": "Le Procope",
+          "cost": 45,
+          "location": "13 Rue de l'Ancienne Comédie"
+        },
+        "dinner": {
+          "name": "Airport Meal",
+          "cost": 25,
+          "location": "Charles de Gaulle Airport"
+        }
+      },
+      "accommodation": {
+        "name": "N/A - Departure Day",
+        "type": "N/A",
+        "cost": 0,
+        "location": "N/A"
+      },
+      "transportation": {
+        "type": "Airport Transfer",
+        "cost": 50,
+        "details": "Private transfer to airport"
+      },
+      "dailyBudget": 235
+    }
+  ],
+  "budgetBreakdown": {
+    "accommodation": 600,
+    "food": 735,
+    "activities": 554,
+    "transportation": 186,
+    "miscellaneous": 125
+  },
+  "packingList": [
+    "Passport and travel documents",
+    "Comfortable walking shoes",
+    "Light jacket or sweater",
+    "Camera or smartphone",
+    "Power adapter (Type C/E for France)",
+    "Sunglasses and sunscreen",
+    "Reusable water bottle",
+    "Day backpack",
+    "Dressy outfit for nice restaurants",
+    "Umbrella or rain jacket",
+    "Medications and prescriptions",
+    "Travel insurance documents",
+    "Credit cards and some cash (Euros)",
+    "Phone charger",
+    "Toiletries",
+    "French phrasebook or translation app"
+  ],
+  "travelTips": [
+    "Learn basic French phrases - locals appreciate the effort",
+    "Most museums are closed on Mondays or Tuesdays - plan accordingly",
+    "Buy a Paris Museum Pass if visiting multiple museums",
+    "Validate your metro tickets before boarding",
+    "Tipping is not mandatory but rounding up is appreciated",
+    "Restaurants often have fixed-price menus (prix fixe) which are good value",
+    "Book popular restaurants in advance",
+    "Pickpockets are common in tourist areas - stay vigilant",
+    "Many shops close on Sundays",
+    "Tap water is safe to drink and free at restaurants"
+  ],
+  "emergencyContacts": {
+    "embassy": "US Embassy: +33 1 43 12 22 22",
+    "police": "Police: 17 or 112",
+    "medical": "SAMU (Emergency Medical): 15"
+  },
+  "weatherForecast": "Spring weather: 12-18°C (54-64°F), partly cloudy with occasional rain",
+  "localCustoms": [
+    "Greet shopkeepers with 'Bonjour' when entering and 'Au revoir' when leaving",
+    "It's customary to say 'Bon appétit' before meals",
+    "Keep your voice down in public spaces",
+    "Dress smartly - Parisians take fashion seriously",
+    "Don't eat or drink on public transportation",
+    "Wait to be seated at restaurants",
+    "Service is slower in restaurants - it's not considered rude",
+    "Always say 'Excusez-moi' when trying to get someone's attention"
+  ]
+}
